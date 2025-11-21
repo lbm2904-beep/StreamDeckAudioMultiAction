@@ -77,8 +77,11 @@ async function listAudioDevices() {
         console.log("\nAvailable Audio Output Devices:");
         console.log("--------------------------------");
         activeDevices.forEach((d: any, idx: number) => {
+            const instanceIdTrimmed = d.InstanceId.replace('SWD\\MMDEVAPI\\', "").toLowerCase();
+
             console.log(`[${idx}] ${d.FriendlyName}`);
-            console.log(`    ID: ${d.InstanceId}`);
+            console.log(`    ID: ${instanceIdTrimmed}`);
+            console.log("");
         });
         return activeDevices;
     } catch (e) {
