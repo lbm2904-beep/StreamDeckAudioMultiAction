@@ -31,7 +31,7 @@ interface Manifest {
 
 // Constants
 
-const DEFAULT_PROFILE_PATH = join(homedir(), "/AppData/Roaming/Elgato/StreamDeck/ProfilesV2"); // Based on user context
+const DEFAULT_PROFILE_PATH = join(homedir(), "/AppData/Roaming/Elgato/StreamDeck/ProfilesV3"); // Based on user context
 const PLUGIN_SOUNDBOARD = "com.elgato.streamdeck.soundboard";
 const PLUGIN_MULTIACTION = "com.elgato.streamdeck.multiactions";
 const UUID_MULTIACTION_ROUTINE = "com.elgato.streamdeck.multiactions.routine";
